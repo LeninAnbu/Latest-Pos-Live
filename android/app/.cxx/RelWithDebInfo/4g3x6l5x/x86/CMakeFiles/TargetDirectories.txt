@@ -1,0 +1,2 @@
+D:/Anbu/S/Pos/poslive/android/app/.cxx/RelWithDebInfo/4g3x6l5x/x86/CMakeFiles/edit_cache.dir
+D:/Anbu/S/Pos/poslive/android/app/.cxx/RelWithDebInfo/4g3x6l5x/x86/CMakeFiles/rebuild_cache.dir
